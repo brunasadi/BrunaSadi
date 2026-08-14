@@ -3,5 +3,6 @@
 -👩‍💻Tecnica em Desenvolvimento de Sistemas 
 <br>
 -💻 Atualmente cusando Engenharia de Software na FIAP 
+-🟨 Estagiária no Itaú Unibanco
 
  
